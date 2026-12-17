@@ -1,6 +1,6 @@
 # One Value Function
 
-Reference implementation of **One Value Function for Many Permutation Puzzles** by Alex Kozik and Prateik Sinha.
+Reference implementation of **One Value Function for Many Permutation Puzzles** by Alex Kozik and Prateik Sinha. Read the [paper (PDF)](paper.pdf).
 
 https://github.com/user-attachments/assets/34292fbf-5e4a-458f-b022-2bb49b26f47d
 
