@@ -1,4 +1,4 @@
-# One Value Function for Many Permutation Puzzles
+# OneValue
 
 Reference implementation of **One Value Function for Many Permutation Puzzles** by Alex Kozik and Prateik Sinha.
 
